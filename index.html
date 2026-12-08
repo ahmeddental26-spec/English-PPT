@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English ppt</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #121212;
+      padding: 20px;
+    }
+
+    .video-container {
+      width: 100%;
+      max-width: 900px; 
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      background-color: #000;
+    }
+
+    video {
+      width: 100%;
+      height: auto; 
+      display: block; 
+    }
+  </style>
+</head>
+<body>
+
+  <div class="video-container">
+    <video controls preload="metadata" poster="anti.jpg">
+      <source src="Eng-ppt-vid.mp4" type="video/mp4">
+      <source src="Eng-ppt-vid.webm" type="video/webm">
+    </video>
+  </div>
+
+</body>
+</html>
